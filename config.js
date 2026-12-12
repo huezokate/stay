@@ -40,11 +40,11 @@ window.STAY_CONFIG = {
 
   extraGuestPerDay: 0, // added per day for each guest after the first
   maxGuests: 2,
-  callPrice: 20,
+  callPrice: 0, // 0 shows the call as free. Set to 20 once Calendly payments are connected.
 
   calendlyUrl: "https://calendly.com/huezokate/30min",
   formspreeEndpoint: "https://formspree.io/f/mkjbrwyp",
-  contactEmail: "REPLACE_ME",
+  contactEmail: "stay@katehuezo.com",
 
   // FAQ. Answers may contain simple HTML.
   faq: [

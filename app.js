@@ -19,8 +19,12 @@
   }
 
   /* ---------- Prices from config ---------- */
+  var callIsFree = !Number(C.callPrice);
   document.querySelectorAll("[data-call-price]").forEach(function (n) {
-    n.textContent = money(C.callPrice);
+    n.textContent = callIsFree ? (n.getAttribute("data-free-text") || "Free") : money(C.callPrice);
+  });
+  document.querySelectorAll("[data-call-per]").forEach(function (n) {
+    n.textContent = callIsFree ? ", 15 min" : " / 15 min";
   });
 
   /* ---------- Package cards ---------- */
