@@ -213,14 +213,29 @@
       headers: { Accept: "application/json" },
     })
       .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
+        if (!res.ok) {
+          // Formspree explains problems (blocked as spam, form not active) in JSON.
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            var msg = data && data.errors && data.errors.length
+              ? data.errors.map(function (x) { return x.message; }).join(" ")
+              : "";
+            var err = new Error("HTTP " + res.status);
+            err.userMessage = msg;
+            throw err;
+          });
+        }
         form.reset();
         f.leaving.min = addDays(today, 1);
         updateTotal();
         setStatus("Dates sent. If you haven't booked your call yet, grab a time above and I'll send your payment link after we talk.", "ok");
       })
-      .catch(function () {
-        setStatus("Your details didn't send. Check your connection and try again.", "err");
+      .catch(function (err) {
+        setStatus(
+          err && err.userMessage
+            ? "Your details didn't send: " + err.userMessage
+            : "Your details didn't send. Check your connection and try again.",
+          "err"
+        );
       })
       .then(function () {
         btn.disabled = false;

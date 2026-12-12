@@ -43,7 +43,7 @@ window.STAY_CONFIG = {
   callPrice: 20,
 
   calendlyUrl: "https://calendly.com/huezokate/30min",
-  formspreeEndpoint: "https://formspree.io/f/REPLACE_ME",
+  formspreeEndpoint: "https://formspree.io/f/mkjbrwyp",
   contactEmail: "REPLACE_ME",
 
   // FAQ. Answers may contain simple HTML.
