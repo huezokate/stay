@@ -4,8 +4,11 @@
  * This repo is public, so never put secrets in this file.
  */
 window.STAY_CONFIG = {
-  // false adds <meta name="robots" content="noindex"> so search engines skip the page.
-  indexable: false,
+  // true lets Google list the page. false hides it from search engines.
+  indexable: true,
+
+  // Prices also appear in the search-engine data near the top of index.html
+  // (the "offers" block). If you change a price here, change it there too.
 
   packages: [
     {

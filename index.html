@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The friend you wish you had in Mammoth</title>
-  <!-- Removed by app.js when config.indexable is true -->
-  <meta name="robots" content="noindex" id="robots-meta">
-  <meta name="description" content="Spend a few days in Mammoth Lakes with a local friend: trails, hot springs at sunset and dinner where the locals eat.">
+  <title>Stay with a Local in Mammoth Lakes, CA | Hot Springs, Trails & Local Guide</title>
+  <meta name="description" content="Spend a few days in Mammoth Lakes with a local: scenic trails, snowshoeing, hot springs at sunset and dinner where locals eat. Bed in a shared room included. From $70/day.">
+  <link rel="canonical" href="https://huezokate.github.io/stay/">
   <meta name="theme-color" content="#1d2742">
 
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://huezokate.github.io/stay/">
+  <meta property="og:site_name" content="Stay with a local in Mammoth">
   <meta property="og:title" content="The friend you wish you had in Mammoth">
   <meta property="og:description" content="Trails, hot springs at sunset and dinner where the locals eat, with your local friend in Mammoth Lakes.">
   <!-- 1200×630 share image. OG images need an absolute URL. -->
@@ -23,6 +24,36 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap">
   <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TouristTrip",
+    "name": "Stay with a local in Mammoth Lakes",
+    "description": "A few days in Mammoth Lakes, California with a local: scenic trails, snowshoeing, hot springs at sunset and dinner where locals eat, with a bed in a shared room included.",
+    "url": "https://huezokate.github.io/stay/",
+    "image": "https://huezokate.github.io/stay/img/og-image.jpg",
+    "touristType": ["Solo travelers", "First-time visitors", "Skiers and snowboarders"],
+    "itinerary": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Mammoth Lakes scenic trails"}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "Eastern Sierra hot springs at sunset"}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Local restaurants in Mammoth Lakes"}}
+      ]
+    },
+    "provider": {
+      "@type": "Person",
+      "name": "Kate Huezo",
+      "knowsLanguage": ["en", "ru", "uk"],
+      "address": {"@type": "PostalAddress", "addressLocality": "Mammoth Lakes", "addressRegion": "CA", "addressCountry": "US"}
+    },
+    "offers": [
+      {"@type": "Offer", "name": "Afternoons with a local", "price": "70", "priceCurrency": "USD", "unitText": "per day"},
+      {"@type": "Offer", "name": "A full day together", "price": "99", "priceCurrency": "USD", "unitText": "per day"}
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -63,7 +94,7 @@
 
     <section id="day" class="section">
       <p class="eyebrow">A day up here</p>
-      <h2>What a day looks like</h2>
+      <h2>What a day in Mammoth Lakes looks like</h2>
       <ol class="timeline">
         <li>
           <span class="timeline__time">Morning</span>

@@ -14,9 +14,8 @@
   }
 
   /* ---------- Indexing ---------- */
-  if (C.indexable) {
-    var robots = $("#robots-meta");
-    if (robots) robots.remove();
+  if (!C.indexable) {
+    document.head.appendChild(el("meta", { name: "robots", content: "noindex" }));
   }
 
   /* ---------- Prices from config ---------- */
