@@ -50,6 +50,10 @@ window.STAY_CONFIG = {
       a: "No. It's a shared room at my place, and I'd rather tell you now than surprise you when you get here. If you need your own room, ask on the call and I'll point you to good places nearby.",
     },
     {
+      q: "Are there pets?",
+      a: "Yes, a small, friendly dog lives here. If you have allergies, tell me on the call.",
+    },
+    {
       q: "What if we don't click?",
       a: "That's what the call is for. If it doesn't feel right for either of us, we don't book. No hard feelings.",
     },
