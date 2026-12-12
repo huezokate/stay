@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The friend you wish you had in Mammoth</title>
+  <!-- Removed by app.js when config.indexable is true -->
+  <meta name="robots" content="noindex" id="robots-meta">
+  <meta name="description" content="Spend a few days in Mammoth Lakes with a local friend: trails, hot springs at sunset and dinner where the locals eat.">
+  <meta name="theme-color" content="#1d2742">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The friend you wish you had in Mammoth">
+  <meta property="og:description" content="Trails, hot springs at sunset and dinner where the locals eat, with your local friend in Mammoth Lakes.">
+  <!-- Placeholder: replace img/og-image.png with a real photo (1200×630). OG images need an absolute URL. -->
+  <meta property="og:image" content="https://huezokate.github.io/stay/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <div class="hero__inner">
+      <div class="sign" role="img" aria-label="Road sign: Mammoth Lakes, elevation 7,880, population you plus me">
+        <span class="sign__name">Mammoth Lakes</span>
+        <span class="sign__meta">Elev. 7,880 · Pop. you + me</span>
+      </div>
+      <h1>The friend you wish you had in Mammoth</h1>
+      <p class="hero__lede">Skip the tourist version. Spend a few days with a local who knows the quiet trails, the hot springs, and where to eat after.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" href="#call">Start with a 15-min call</a>
+        <a class="btn btn--ghost" href="#about">Meet Kate</a>
+      </div>
+    </div>
+    <svg class="ridge" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path class="ridge__back" d="M0 140 L120 90 L210 120 L330 40 L430 110 L520 70 L640 130 L760 50 L860 100 L980 30 L1100 105 L1210 65 L1330 115 L1440 80 L1440 220 L0 220 Z"/>
+      <path class="ridge__front" d="M0 180 L90 150 L190 172 L300 120 L410 165 L520 140 L620 175 L740 128 L860 168 L960 145 L1080 178 L1190 138 L1300 170 L1440 150 L1440 220 L0 220 Z"/>
+    </svg>
+  </header>
+
+  <main id="main">
+    <section id="about" class="section about">
+      <div class="about__photo">
+        <!-- Swap for: <img src="./img/kate.jpg" alt="Kate on the mountain" width="480" height="600"> -->
+        <div class="photo-placeholder" role="img" aria-label="Photo of Kate coming soon">Photo of Kate</div>
+      </div>
+      <div class="about__text">
+        <p class="eyebrow">About</p>
+        <h2>I left tech for the mountain</h2>
+        <p>I spent years designing apps in San Francisco. This winter I traded the laptop for a lift pass, and now I work on the mountain.</p>
+        <p>When you visit, I'm the friend who knows which trail is quiet at four, when to hit the hot springs, and which booth to grab for dinner. You get a real local day, not a tour.</p>
+        <p class="langs"><span lang="ru">Говорю по-русски</span> · <span lang="uk">Розмовляю українською</span></p>
+      </div>
+    </section>
+
+    <section id="day" class="section">
+      <p class="eyebrow">A day up here</p>
+      <h2>What a day looks like</h2>
+      <ol class="timeline">
+        <li>
+          <span class="timeline__time">Morning</span>
+          <h3>Ride</h3>
+          <p>Mornings are for the mountain. Ride on your own, or join me for a few laps on a full day.</p>
+        </li>
+        <li>
+          <span class="timeline__time">Late afternoon</span>
+          <h3>Scenic trails and stories</h3>
+          <p>A short trail or snowshoe loop, and the stories behind the town.</p>
+        </li>
+        <li class="timeline__accent">
+          <span class="timeline__time">Sunset</span>
+          <h3>Hot springs</h3>
+          <p>The best light of the day, from warm water in the middle of the snow.</p>
+        </li>
+        <li>
+          <span class="timeline__time">Evening</span>
+          <h3>Dinner like a local</h3>
+          <p>The places locals actually eat. Then an early night, or après if you've still got it in you.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="fit" class="section">
+      <p class="eyebrow">Is this for you?</p>
+      <h2>Honest fit check</h2>
+      <div class="fit">
+        <div class="fit__col fit__col--yes">
+          <h3>Great fit</h3>
+          <ul>
+            <li>Solo travelers and first-timers</li>
+            <li>People curious about mountain life</li>
+            <li>Bay Area folks who need a reset</li>
+          </ul>
+        </div>
+        <div class="fit__col fit__col--no">
+          <h3>Not a fit</h3>
+          <ul>
+            <li>Looking for a party crash pad</li>
+            <li>Needing a private room</li>
+            <li>Wanting an all-day slope guide</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="section">
+      <p class="eyebrow">Packages</p>
+      <h2>Pick your pace</h2>
+      <p class="lede">Priced per day. I host one guest or pair at a time, and only a few dates this winter.</p>
+      <div class="packages" id="package-cards"></div>
+      <p class="note">Need somewhere else to stay? Ask on the call and I'll tell you where I'd send a friend.</p>
+    </section>
+
+    <section id="how" class="section">
+      <p class="eyebrow">How booking works</p>
+      <h2>Three steps, no surprises</h2>
+      <ol class="steps">
+        <li><h3>Book a 15-minute call (<span data-call-price></span>)</h3><p>We meet over video and see if it clicks.</p></li>
+        <li><h3>Send your dates</h3><p>Use the form below. Nothing is charged yet.</p></li>
+        <li><h3>I confirm and send a payment link</h3><p>Once we've talked, I lock in your dates and send a secure link to pay.</p></li>
+      </ol>
+    </section>
+
+    <section id="call" class="section call">
+      <p class="eyebrow">Meet me first</p>
+      <h2>A quick call before anything else</h2>
+      <p class="call__price"><strong data-call-price></strong> / 15 min</p>
+      <p>Ask anything, get a feel for me, and leave with a few local tips either way.</p>
+      <a class="btn btn--primary" id="calendly-link" href="#" target="_blank" rel="noopener">Book the call <span class="sr-only">(opens in a new tab)</span></a>
+      <p class="note" id="calendly-note" hidden>The booking link isn't connected yet.</p>
+    </section>
+
+    <section id="book" class="section">
+      <p class="eyebrow">Send your dates</p>
+      <h2>Request your stay</h2>
+      <p class="lede">No payment now. I'll confirm after our call.</p>
+
+      <form id="booking-form" class="form" novalidate>
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+          <p class="error" id="err-name" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="err-email">
+          <p class="error" id="err-email" aria-live="polite"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-arriving">Arriving</label>
+            <input id="f-arriving" name="arriving" type="date" required aria-describedby="err-arriving">
+            <p class="error" id="err-arriving" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-leaving">Leaving</label>
+            <input id="f-leaving" name="leaving" type="date" required aria-describedby="err-leaving">
+            <p class="error" id="err-leaving" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-package">Package</label>
+            <select id="f-package" name="package"></select>
+          </div>
+          <div class="field">
+            <label for="f-guests">Guests</label>
+            <select id="f-guests" name="guests"></select>
+          </div>
+        </div>
+
+        <fieldset class="field">
+          <legend>After-work vibe</legend>
+          <div class="radio-cards">
+            <label class="radio-card"><input type="radio" name="vibe" value="More nature" checked><span>More nature</span></label>
+            <label class="radio-card"><input type="radio" name="vibe" value="More social"><span>More social</span></label>
+            <label class="radio-card"><input type="radio" name="vibe" value="A bit of both"><span>A bit of both</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Specific interests <span class="optional">(optional)</span></legend>
+          <div class="checks">
+            <label><input type="checkbox" name="interest" value="Hot springs at sunset"> Hot springs at sunset</label>
+            <label><input type="checkbox" name="interest" value="Scenic trail or snowshoe"> Scenic trail or snowshoe</label>
+            <label><input type="checkbox" name="interest" value="Dinner at a local favorite"> Dinner at a local favorite</label>
+            <label><input type="checkbox" name="interest" value="Après with locals"> Après with locals</label>
+            <label><input type="checkbox" name="interest" value="Stargazing"> Stargazing</label>
+            <label><input type="checkbox" name="interest" value="Sketching the view at sunset"> Sketching the view at sunset (supplies included)</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="f-notes">Tell me more <span class="optional">(optional)</span></label>
+          <textarea id="f-notes" name="notes" rows="4"></textarea>
+        </div>
+
+        <!-- Honeypot: humans never see this; Formspree rejects submissions that fill it -->
+        <div class="hp" aria-hidden="true">
+          <label for="f-gotcha">Leave this empty</label>
+          <input id="f-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="total" aria-live="polite">
+          <span id="total-breakdown">Pick your dates</span>
+          <strong id="total-amount">$0</strong>
+        </div>
+
+        <button class="btn btn--primary btn--block" type="submit" id="submit-btn">Send my dates</button>
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="faq" class="section">
+      <p class="eyebrow">Questions</p>
+      <h2>Good to know</h2>
+      <div class="faq" id="faq-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Kate · Mammoth Lakes, CA</p>
+    <p id="footer-contact"></p>
+  </footer>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
